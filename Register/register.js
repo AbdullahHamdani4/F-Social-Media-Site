@@ -27,5 +27,5 @@ form1.addEventListener("submit", (event) => {
      usersDatabase.push(data)
      localStorage.setItem("userData", JSON.stringify(usersDatabase))
         makeCurrentUser(data.email)
-        window.location.replace("/Dasboard/dashboard.html");
+        window.location.replace("/Dashboard");
 })

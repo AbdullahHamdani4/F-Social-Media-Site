@@ -45,7 +45,7 @@ form.addEventListener("submit", (e) => {
         makeCurrentUser(email)
         sweety("Login Successfully", "Redirecting you to Dasboard", "success").then((result) => {
             if (result.isConfirmed) {
-                window.location.replace("/Dasboard/dashboard.html")
+                window.location.replace("/Dashboard")
             }
         })
         emailInput.value = ""

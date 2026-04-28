@@ -152,7 +152,9 @@ let createPostsThroughMap=()=>{
 postsSection.innerHTML = returnedArr.join("")
  }
 createPostsThroughMap()
-
+if (!localStorage.getItem("Current User")) {
+    window.location.replace("/");
+}
 
 
 
